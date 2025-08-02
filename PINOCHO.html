@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio | Cuentos Infantiles</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* General */
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #333;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Encabezado */
+    header {
+      background-color: #9b0000;
+      padding: 1rem;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      z-index: 1;
+      position: relative;
+    }
+
+    /* Luces de teatro */
+    .luces-teatro {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-evenly;
+      padding: 0.3rem 0;
+    }
+
+    .luz {
+      width: 12px;
+      height: 12px;
+      background: #fbbf24;
+      border-radius: 50%;
+      box-shadow: 0 0 5px #fbbf24;
+      animation: encender 1.5s infinite;
+    }
+
+    @keyframes encender {
+      0%, 100% {
+        opacity: 0.2;
+        box-shadow: none;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 1;
+        box-shadow: 0 0 8px #fbbf24, 0 0 12px #f59e0b;
+        transform: scale(1.2);
+      }
+    }
+
+    .luz:nth-child(1)  { animation-delay: 0s; }
+    .luz:nth-child(2)  { animation-delay: 0.2s; }
+    .luz:nth-child(3)  { animation-delay: 0.4s; }
+    .luz:nth-child(4)  { animation-delay: 0.6s; }
+    .luz:nth-child(5)  { animation-delay: 0.8s; }
+    .luz:nth-child(6)  { animation-delay: 1s; }
+    .luz:nth-child(7)  { animation-delay: 1.2s; }
+    .luz:nth-child(8)  { animation-delay: 1.4s; }
+    .luz:nth-child(9)  { animation-delay: 1.6s; }
+    .luz:nth-child(10) { animation-delay: 1.8s; }
+    .luz:nth-child(11) { animation-delay: 2s; }
+    .luz:nth-child(12) { animation-delay: 2.2s; }
+
+    /* Contenido principal */
+    main.inicio {
+      flex: 1;
+      display: flex;
+      padding: 0;
+    }
+
+    .bienvenida {
+      background: #ffffff;
+      width: 100vw;
+      height: 100%;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-sizing: border-box;
+    }
+
+    .bienvenida h2 {
+      text-align: center;
+      color: #fbbf24;
+      margin-top: 0;
+    }
+
+    .bienvenida p {
+      text-align: justify;
+      font-size: 1.05rem;
+      max-width: 800px;
+      margin-bottom: 1rem;
+    }
+
+    .img-portada {
+      max-width: 600px;
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+      margin-top: 2rem;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .botones {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .card-btn {
+      display: block;
+      background-color: #fbbf24;
+      color: #000;
+      text-decoration: none;
+      padding: 1.5rem;
+      border-radius: 20px;
+      width: 80%;
+      max-width: 300px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s, background-color 0.3s;
+      text-align: center;
+    }
+
+    .card-btn h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.3rem;
+    }
+
+    .card-btn p {
+      margin: 0;
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    .card-btn:hover {
+      background-color: #f59e0b;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #9b0000;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CUENTOS INFANTILES</h1>
+    <div class="luces-teatro">
+      <span class="luz"></span><span class="luz"></span><span class="luz"></span>
+      <span class="luz"></span><span class="luz"></span><span class="luz"></span>
+      <span class="luz"></span><span class="luz"></span><span class="luz"></span>
+      <span class="luz"></span><span class="luz"></span><span class="luz"></span>
+    </div>
+  </header>
+
+  <main class="inicio">
+    <section class="bienvenida">
+      <h2>PROYECTO TEATRAL</h2>
+      <p>
+        Este sitio presenta un proyecto escénico desarrollado por estudiantes de Diseño Gráfico Digital; Christopher Chable, Ximena Sánchez y César Verdi. 
+        Se trata de una obra infantil "PINOCHO" basada en el cuento clásico, utilizando una técnica visual cómica llamada <strong>“enanos falsos”</strong>.
+      </p>
+      <p>
+        Explora cómo se construyó el proyecto, qué técnica se usó y cómo se diseñó su escenografía. 
+        Este montaje busca despertar la imaginación de los más pequeños mediante elementos visuales llamativos y recursos teatrales creativos.
+      </p>
+
+      <div class="botones">
+        <a href="Nav1.html" class="card-btn">
+          <h3>Sobre el Proyecto</h3>
+          <p>Conoce los objetivos y el público de la obra.</p>
+        </a>
+
+        <a href="Nav2.html" class="card-btn">
+          <h3>Técnica de Enanos Falsos</h3>
+          <p>Descubre cómo se logra este efecto escénico cómico.</p>
+        </a>
+
+        <a href="Nav3.html" class="card-btn">
+          <h3>Escenografía</h3>
+          <p>Explora el estilo visual, utilería y uso del fondo verde.</p>
+        </a>
+
+        <a href="#" class="card-btn">
+          <h3>CLICK PARA VER OBRA COMPLETA</h3>
+          <p>Disfruta la obra completa de Pinocho.</p>
+        </a>
+      </div>
+
+      <img src="imagenes/ppp.jpg" alt="Ilustración teatral infantil con personajes de la obra Pinocchio" class="img-portada" />
+    </section>
+  </main>
+
+  <footer>
+    <p>DERECHOS RESERVADOS - ALEJANDRO, XIMENA, CÉSAR</p>
+  </footer>
+</body>
+</html>

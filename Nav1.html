@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sobre el Proyecto | Cuentos Infantiles</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background-color: #ffffff;
+      color: #333;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: #9b0000;
+      padding: 1.5rem 1rem 3rem;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+    }
+
+    /* Luces de teatro */
+    .luces-teatro {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-evenly;
+      padding: 0.3rem 0;
+    }
+
+    .luz {
+      width: 12px;
+      height: 12px;
+      background: #fbbf24;
+      border-radius: 50%;
+      box-shadow: 0 0 5px #fbbf24;
+      animation: encender 1.5s infinite;
+    }
+
+    @keyframes encender {
+      0%, 100% {
+        opacity: 0.2;
+        box-shadow: none;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 1;
+        box-shadow: 0 0 8px #fbbf24, 0 0 12px #f59e0b;
+        transform: scale(1.2);
+      }
+    }
+
+    .luz:nth-child(1)  { animation-delay: 0s; }
+    .luz:nth-child(2)  { animation-delay: 0.2s; }
+    .luz:nth-child(3)  { animation-delay: 0.4s; }
+    .luz:nth-child(4)  { animation-delay: 0.6s; }
+    .luz:nth-child(5)  { animation-delay: 0.8s; }
+    .luz:nth-child(6)  { animation-delay: 1s; }
+    .luz:nth-child(7)  { animation-delay: 1.2s; }
+    .luz:nth-child(8)  { animation-delay: 1.4s; }
+    .luz:nth-child(9)  { animation-delay: 1.6s; }
+    .luz:nth-child(10) { animation-delay: 1.8s; }
+    .luz:nth-child(11) { animation-delay: 2s; }
+    .luz:nth-child(12) { animation-delay: 2.2s; }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background-color: #fbbf24;
+      padding: 1rem 0;
+    }
+
+    .nav-link {
+      color: #000;
+      font-weight: 700;
+      font-size: 1.2rem;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 15px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .nav-link:hover {
+      background-color: #9b0000;
+      color: white;
+    }
+
+    .nav-link.active {
+      background-color: #9b0000;
+      color: white;
+      box-shadow: 0 0 8px #ffffff;
+    }
+
+    main {
+      flex-grow: 1;
+      padding: 2rem 1.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    section {
+      background-color: #fffaf0;
+      padding: 1.5rem 2rem;
+      border-radius: 12px;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      margin-bottom: 1rem;
+      font-size: 2rem;
+      color: #9b0000;
+    }
+
+    section p {
+      margin-bottom: 1rem;
+      text-align: justify;
+      font-size: 1.1rem;
+    }
+
+    .imagenes {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .imagenes img {
+      max-width: 45%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      background-color: #9b0000;
+      text-align: center;
+      padding: 1rem;
+      font-weight: 600;
+      color: white;
+      font-size: 1rem;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CUENTO INFANTIL CON ENANOS FALSOS</h1>
+    <nav>
+      <a href="PINOCHO.html" class="nav-link">INICIO</a>
+      <a href="Nav1.html" class="nav-link active">SOBRE EL PROYECTO</a>
+      <a href="Nav2.html" class="nav-link">TÉCNICA</a>
+      <a href="Nav3.html" class="nav-link">ESCENOGRAFÍA</a>
+    </nav>
+    <div class="luces-teatro">
+      <span class="luz"></span>
+      <span class="luz"></span>
+      <span class="luz"></span>
+      <span class="luz"></span>
+      <span class="luz"></span>
+      <span class="luz"></span>
+      <span class="luz"></span>
+      <span class="luz"></span>
+      <span class="luz"></span>
+      <span class="luz"></span>
+      <span class="luz"></span>
+      <span class="luz"></span>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Sobre el Proyecto</h2>
+      <p>
+        "Pinocho: una historia en perspectiva" es un proyecto teatral desarrollado por los estudiantes Christopher Chablé, Ximena Sánchez y César Verdi, del 6° cuatrimestre de la Licenciatura en Diseño Gráfico Digital. Esta puesta en escena forma parte de un ejercicio académico que fusiona diseño, expresión corporal y técnicas escénicas innovadoras.
+      </p>
+      <p>
+        La historia cobra vida a través del talento de los estudiantes: Christopher Chablé interpreta a Gepetto y a Pepe Grillo, Ximena Sánchez da vida al Hada Azul y al Zorro, mientras que César Verdi encarna al propio Pinocho.
+        La obra está dirigida a todo tipo de público, sin una edad específica, ya que combina humor, fantasía y recursos visuales que pueden disfrutarse tanto por niñas y niños como por jóvenes y adultos.
+      </p>
+      <p>
+        El objetivo principal del proyecto es reinterpretar el clásico cuento de Pinocho mediante el uso de la técnica teatral de Enanitos Falsos, que juega con la perspectiva escénica y efectos visuales para simular cambios de escala y proporción entre los personajes.
+      </p>
+
+      <div class="imagenes">
+        <img src="imagenes/ppp.jpg" alt="Escena del proyecto teatral Pinocho" />
+        <img src="imagenes/imagen1.jpg" alt="Actores en técnica de enanos falsos" />
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Licenciatura en Diseño Gráfico Digital – 6° Cuatrimestre</p>
+  </footer>
+</body>
+</html>
